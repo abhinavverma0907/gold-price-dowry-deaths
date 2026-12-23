@@ -1,0 +1,7 @@
+regression,n,r,R squared,slope,std error,intercept,t value,df,p value,Durbin-Watson,lag (years)
+"levels, dowry 1 yr later",23,-0.0423,0.0018,-0.0082,0.0424,1.2872,-0.1941,21,0.848,0.146,1
+"year-on-year % changes, dowry 1 yr later",23,-0.0196,0.0004,-0.0082,0.0916,-1.9527,-0.09,21,0.9292,2.293,1
+"levels, dowry 2 yr later",22,-0.074,0.0055,-0.0144,0.0434,1.3156,-0.3318,20,0.7435,0.1302,2
+"year-on-year % changes, dowry 2 yr later",22,0.1258,0.0158,0.0529,0.0933,-2.0584,0.5672,20,0.5769,2.1981,2
+"levels, dowry 3 yr later",21,-0.2036,0.0415,-0.0396,0.0437,1.4529,-0.9065,19,0.376,0.122,3
+"year-on-year % changes, dowry 3 yr later",21,-0.0786,0.0062,-0.0312,0.0906,-1.4952,-0.3439,19,0.7347,1.696,3

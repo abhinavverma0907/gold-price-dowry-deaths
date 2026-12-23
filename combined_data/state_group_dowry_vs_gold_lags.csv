@@ -1,0 +1,13 @@
+regression,n,r,R squared,slope,std error,intercept,t value,df,p value,Durbin-Watson,group,lag_years,predictor
+"High Dowry: Gold Price Jump, Lag 1 yr",23,0.0448,0.002,0.019,0.0924,-2.2015,0.2057,21,0.839,2.3825,High Dowry,1,Gold Price % Change
+"High Dowry: Affordability Jump, Lag 1 yr",23,-0.0548,0.003,-0.0232,0.0922,-1.9184,-0.2515,21,0.8038,2.3072,High Dowry,1,Affordability % Change
+"Low Dowry: Gold Price Jump, Lag 1 yr",23,0.3497,0.1223,0.4028,0.2355,-6.7973,1.7105,21,0.1019,2.1968,Low Dowry,1,Gold Price % Change
+"Low Dowry: Affordability Jump, Lag 1 yr",23,0.4698,0.2207,0.5403,0.2216,-2.8049,2.4385,21,0.0237,2.1556,Low Dowry,1,Affordability % Change
+"High Dowry: Gold Price Jump, Lag 2 yr",22,0.1631,0.0266,0.0692,0.0936,-2.8134,0.7394,20,0.4682,2.264,High Dowry,2,Gold Price % Change
+"High Dowry: Affordability Jump, Lag 2 yr",22,0.1131,0.0128,0.048,0.0942,-2.0429,0.5093,20,0.6161,2.2307,High Dowry,2,Affordability % Change
+"Low Dowry: Gold Price Jump, Lag 2 yr",22,0.199,0.0396,0.2295,0.2528,-4.5815,0.9079,20,0.3747,2.2899,Low Dowry,2,Gold Price % Change
+"Low Dowry: Affordability Jump, Lag 2 yr",22,0.1912,0.0365,0.2202,0.2528,-2.1372,0.871,20,0.3941,2.2843,Low Dowry,2,Affordability % Change
+"High Dowry: Gold Price Jump, Lag 3 yr",21,-0.0583,0.0034,-0.0233,0.0917,-1.2518,-0.2544,19,0.8019,1.7488,High Dowry,3,Gold Price % Change
+"High Dowry: Affordability Jump, Lag 3 yr",21,-0.0559,0.0031,-0.0223,0.0915,-1.502,-0.2443,19,0.8097,1.7502,High Dowry,3,Affordability % Change
+"Low Dowry: Gold Price Jump, Lag 3 yr",21,-0.0904,0.0082,-0.1042,0.2631,-0.1065,-0.3959,19,0.6966,2.062,Low Dowry,3,Gold Price % Change
+"Low Dowry: Affordability Jump, Lag 3 yr",21,-0.2408,0.058,-0.2765,0.2557,-0.8772,-1.0812,19,0.2931,2.0634,Low Dowry,3,Affordability % Change

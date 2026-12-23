@@ -1,0 +1,11 @@
+# NCRB report PDFs are ~20 MB each; keep them local (see dowry_data_and_analysis/DATA_LOG.md)
+dowry_data_and_analysis/data/dowry/*/*.pdf
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store

@@ -1,0 +1,3 @@
+regression,n,r,R squared,slope,std error,intercept,t value,df,p value,Durbin-Watson
+levels,24,-0.0647,0.0042,-0.0124,0.0406,1.3156,-0.3043,22,0.7638,0.1497
+year-on-year % changes,23,0.1543,0.0238,0.0651,0.0909,-2.1451,0.7156,21,0.4821,2.2717

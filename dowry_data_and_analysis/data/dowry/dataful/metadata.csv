@@ -1,0 +1,10 @@
+organisation,National Crime Record Bureau
+sectors,"Home Affairs and Enforcement"
+updated_frequency,Yearly
+granularity,"Year, State"
+time_saved,6 hours
+source,"NCRB: Crime in India"
+source_link,"https://www.ncrb.gov.in/crime-in-india-table-content.html"
+time_period,"2001 to 2023"
+units,"incidence in absolute number, victims in absolute number, crime_rate per lakh women population"
+citation,"National Crime Record Bureau. NCRB - Crimes against Women: Year and State wise Incidence, Victims, and Crime Rates of Dowry Crimes Against Women [Data set]. Dataful. https://dataful.in/datasets/23538/23538"
